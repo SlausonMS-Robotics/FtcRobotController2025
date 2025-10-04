@@ -25,4 +25,10 @@ android {
 
 dependencies {
     implementation project(':FtcRobotController')
+
+    // Pedro Pathing (required)
+    implementation 'com.pedropathing:ftc:2.0.2'
+
+    // Optional: Pedro Telemetry UI/panels
+    implementation 'com.pedropathing:telemetry:1.0.0'
 }
